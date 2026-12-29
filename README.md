@@ -4,7 +4,7 @@ Just someone that really likes computers.
 
 ## 🚀 About Me
 
-⚡I make most things for fun.
+⚡ I make most things for fun.
 
 🐧 Linux enthusiast
 
