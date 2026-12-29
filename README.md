@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hello 👋 Im S3b-Sudo
 
-<!--
-**S3b-sudo/S3b-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just someone that really likes computers.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+⚡I make most things for fun.
+🐧 Linux enthusiast
+🌱 I’m currently learning some basics of JS and Rust.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technologies
+Python
+Some HTML/CSS
+
+## Upcoming Projects
+¯\_(ツ)_/¯
+
