@@ -12,6 +12,7 @@ Just someone that really likes computers.
 
 ## 💻 Technologies
 Python
+
 Some HTML/CSS
 
 ## Upcoming Projects
