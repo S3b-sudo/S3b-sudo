@@ -13,8 +13,14 @@ Just someone that really likes computers.
 ## 💻 Technologies
 Python
 
-Some HTML/CSS
+HTML/CSS
 
-## Upcoming Projects
+## 🧠 Learning
+Rust
+
+React
+## 🕓 Upcoming Projects
 ¯\_(ツ)_/¯
+
+🐟 Fish
 
